@@ -6,6 +6,10 @@ For new releases, use headings in the format `## [x.y.z] - YYYY-MM-DD`. When an 
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-04
+
+- Development and verification baseline aligned to Pi 1.8.0; `peerDependencies` are declared as `"*"` following Pi's official convention, without restricting the host version.
+
 ## [0.2.1] - 2026-11-25
 
 ### Added
