@@ -6,6 +6,8 @@ A minimal Pi `extension` (扩展) package for viewing the quota (配额) usage o
 
 This document is the only body of truth for the mechanism of this extension. The document map is in [`doc/README.md`](./doc/README.md), and the terms are in [`doc/术语表.md`](./doc/术语表.md).
 
+Developed and verified against Pi 1.8.0; the host Pi range is declared in `peerDependencies`.
+
 ## First-version scope
 
 Four verified paths are currently covered:

@@ -6,6 +6,8 @@
 
 本文是本扩展机制规格的唯一正文。文档导航见 [`doc/README.md`](./doc/README.md)，术语见 [`doc/术语表.md`](./doc/术语表.md)。
 
+开发与验证基线为 Pi 1.8.0；宿主 Pi 版本由 `peerDependencies` 声明。
+
 ## 第一版范围
 
 当前接入 4 个已验证路径：
